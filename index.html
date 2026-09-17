@@ -596,6 +596,20 @@
     .h-nav{display:none} .h-cta-btn{display:none} .h-hamburger{display:flex}
   }
 
+
+  /* ─── FIX: 旧nav CSSを内側のnav要素に当たらないようにリセット ─── */
+  .site-header nav[aria-label="Main"] {
+    position: static !important;
+    height: auto !important;
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+  .site-header nav[aria-label="Main"] ul.h-nav {
+    display: flex !important;
+  }
+
 </style>
 </head>
 <body>
