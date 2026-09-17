@@ -610,6 +610,57 @@
     display: flex !important;
   }
 
+
+  /* ═══ MOBILE COMPLETE FIX ═══ */
+  /* 旧 nav{} ルールを site-header内のnavに適用させない */
+  .site-header > .h-inner > nav[aria-label="Main"] {
+    position: static !important;
+    top: auto !important; left: auto !important; right: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    display: block !important;
+    backdrop-filter: none !important;
+    z-index: auto !important;
+    flex-direction: row !important;
+  }
+  .site-header > .h-inner > nav[aria-label="Main"] ul.h-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 4px !important;
+  }
+  @media (max-width: 768px) {
+    /* navリンクを隠す・ハンバーガーを出す */
+    .site-header > .h-inner > nav[aria-label="Main"] { display: none !important; }
+    .h-cta-btn { display: none !important; }
+    .h-hamburger { display: flex !important; }
+    /* マーキー修正 */
+    .marquee-belt { display: block !important; overflow: hidden !important; }
+    .marquee-inner { display: flex !important; }
+  }
+  @media (min-width: 769px) {
+    .h-hamburger { display: none !important; }
+    .h-cta-btn { display: flex !important; }
+  }
+
+
+  /* drawer強制fixed */
+  #h-drawer {
+    position: fixed !important;
+    top: 0 !important; left: 0 !important; bottom: 0 !important;
+    width: 280px !important; z-index: 9999 !important;
+    background: #0d0d14 !important;
+    transform: translateX(-100%) !important;
+    transition: transform .28s cubic-bezier(.4,0,.2,1) !important;
+  }
+  #h-drawer.open { transform: translateX(0) !important; }
+  #h-scrim {
+    position: fixed !important; inset: 0 !important;
+    background: rgba(0,0,0,.55) !important; z-index: 9998 !important;
+  }
+
 </style>
 </head>
 <body>
