@@ -498,35 +498,140 @@
     .member-card { padding: 28px 22px; }
     footer { padding: 28px 20px; flex-direction: column; text-align: center; }
   }
+
+  /* ─── SITE HEADER (improved) ─── */
+  .site-header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    height: 64px;
+    background: rgba(10,10,15,.93);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,.07);
+  }
+  .site-header .h-inner {
+    max-width: 1100px; margin: 0 auto; height: 100%;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 28px;
+  }
+  .h-brand img { height: 36px; display: block; }
+  .h-nav { display: flex; align-items: center; gap: 4px; list-style: none; }
+  .h-nav a {
+    color: rgba(255,255,255,.65); font-size: .85rem;
+    text-decoration: none; padding: 6px 14px; border-radius: 6px;
+    font-family: var(--font-en); transition: all .15s; cursor: pointer;
+  }
+  .h-nav a:hover { color: #fff; background: rgba(255,255,255,.06); }
+  .h-nav a[aria-current="page"] {
+    color: #fff; background: rgba(79,110,247,.18); font-weight: 500;
+  }
+  .h-actions { display: flex; align-items: center; gap: 10px; }
+  .h-cta-btn {
+    background: var(--accent); color: #fff; border: none;
+    padding: 8px 18px; border-radius: 6px; font-size: .83rem;
+    font-weight: 500; cursor: pointer; font-family: var(--font-jp);
+    transition: background .15s; white-space: nowrap;
+  }
+  .h-cta-btn:hover { background: #3d5ee0; }
+  .h-hamburger {
+    display: none; background: none; border: none; cursor: pointer;
+    padding: 8px; color: #fff; flex-direction: column; gap: 5px;
+  }
+  .h-hamburger .hbar {
+    display: block; width: 22px; height: 2px;
+    background: currentColor; border-radius: 2px; transition: all .25s;
+  }
+  .h-scrim {
+    position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 300;
+    opacity: 0; pointer-events: none; transition: opacity .25s;
+  }
+  .h-scrim.open { opacity: 1; pointer-events: all; }
+  .h-drawer {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 280px; z-index: 301;
+    background: #0d0d14; border-right: 1px solid rgba(255,255,255,.08);
+    padding: 80px 24px 32px; display: flex; flex-direction: column; gap: 4px;
+    transform: translateX(-100%); transition: transform .28s cubic-bezier(.4,0,.2,1);
+  }
+  .h-drawer.open { transform: translateX(0); }
+  .h-drawer a {
+    color: rgba(255,255,255,.7); text-decoration: none;
+    padding: 12px 14px; border-radius: 8px; font-size: .95rem;
+    transition: all .15s; cursor: pointer; display: block;
+  }
+  .h-drawer a:hover { color: #fff; background: rgba(255,255,255,.06); }
+  .h-drawer a[aria-current="page"] { color: #fff; background: rgba(79,110,247,.18); }
+  .drawer-foot { margin-top: auto; }
+  .drawer-foot a {
+    display: block; background: var(--accent); color: #fff;
+    text-align: center; padding: 12px; border-radius: 8px; font-weight: 500;
+  }
+  /* MARQUEE */
+  .marquee-belt {
+    background: #0a0a0f; border-bottom: 1px solid rgba(255,255,255,.06);
+    padding: 13px 0; overflow: hidden; position: relative;
+  }
+  .marquee-belt::before,.marquee-belt::after {
+    content: ''; position: absolute; top: 0; bottom: 0; width: 100px; z-index: 1;
+  }
+  .marquee-belt::before { left:0; background: linear-gradient(to right,#0a0a0f,transparent); }
+  .marquee-belt::after  { right:0; background: linear-gradient(to left,#0a0a0f,transparent); }
+  .marquee-inner {
+    display: flex; width: max-content;
+    animation: mqs 30s linear infinite;
+  }
+  .marquee-inner:hover { animation-play-state: paused; }
+  @keyframes mqs { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+  @media (prefers-reduced-motion:reduce){.marquee-inner{animation:none}}
+  .mq-item {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 0 32px; white-space: nowrap;
+    font-size: .77rem; font-family: var(--font-en);
+    color: rgba(255,255,255,.32); letter-spacing: .04em;
+  }
+  .mq-item strong { color: rgba(255,255,255,.58); font-weight: 500; }
+  .mq-dot { width:4px;height:4px;border-radius:50%;background:rgba(79,110,247,.5);flex-shrink:0; }
+  /* CARD flex fix */
+  .div-card { display:flex !important; flex-direction:column !important; }
+  .div-card .div-more { margin-top:auto; }
+  @media(max-width:768px){
+    .h-nav{display:none} .h-cta-btn{display:none} .h-hamburger{display:flex}
+  }
+
 </style>
 </head>
 <body>
 
 <!-- NAV -->
-<nav>
-  <a class="nav-logo" href="#" onclick="showPage('home'); return false;">
-    <img src="logo.png" alt="Pylex Group">
-  </a>
-  <ul class="nav-links">
-    <li><a onclick="showPage('home'); scrollToSection('about');">About</a></li>
-    <li><a onclick="showPage('home'); scrollToSection('divisions');">事業紹介</a></li>
-    <li><a onclick="showPage('member');">Member</a></li>
-    <li><a onclick="showPage('home'); scrollToSection('contact');">Contact</a></li>
-  </ul>
-  <button class="nav-contact" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
-  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </button>
+<header class="site-header" role="banner">
+  <div class="h-inner">
+    <a class="h-brand" href="#" onclick="showPage('home'); return false;" aria-label="Pylex Group ホームへ">
+      <img src="logo.png" alt="Pylex Group">
+    </a>
+    <nav aria-label="Main">
+      <ul class="h-nav" role="list">
+        <li><a id="hn-about" onclick="showPage('home'); scrollToSection('about');">About</a></li>
+        <li><a id="hn-div"   onclick="showPage('home'); scrollToSection('divisions');">事業紹介</a></li>
+        <li><a id="hn-mem"   onclick="showPage('member');">Member</a></li>
+        <li><a href="aio.html">AIO</a></li>
+        <li><a id="hn-con"   onclick="showPage('home'); scrollToSection('contact');">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="h-actions">
+      <button class="h-cta-btn" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+      <button class="h-hamburger" id="h-btn" aria-expanded="false" aria-controls="h-drawer" aria-label="メニューを開く">
+        <span class="hbar"></span><span class="hbar"></span><span class="hbar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="h-scrim" id="h-scrim" aria-hidden="true"></div>
+<nav id="h-drawer" class="h-drawer" aria-label="モバイルナビゲーション" aria-hidden="true">
+  <a onclick="closeHD(); showPage('home'); scrollToSection('about');">About</a>
+  <a onclick="closeHD(); showPage('home'); scrollToSection('divisions');">事業紹介</a>
+  <a onclick="closeHD(); showPage('member');">Member</a>
+  <a href="aio.html">AIO</a>
+  <a onclick="closeHD(); showPage('home'); scrollToSection('contact');">Contact</a>
+  <div class="drawer-foot"><a onclick="closeHD(); showPage('home'); scrollToSection('contact');">お問い合わせ →</a></div>
 </nav>
-
-<!-- モバイルメニュー -->
-<div class="mobile-menu" id="mobileMenu">
-  <button onclick="mobileNav('home','about')">About</button>
-  <button onclick="mobileNav('home','divisions')">事業紹介</button>
-  <button onclick="mobileNav('member', null)">Member</button>
-  <button onclick="mobileNav('home','contact')">Contact</button>
-  <button class="mobile-contact-btn" onclick="mobileNav('home','contact')">お問い合わせ</button>
-</div>
 
 
 <!-- ========== HOME PAGE ========== -->
@@ -543,6 +648,30 @@
     </div>
     <div class="hero-scroll"><div class="scroll-dot"></div><span>Scroll</span></div>
   </section>
+  <!-- MARQUEE -->
+  <div class="marquee-belt" role="marquee" aria-label="Pylex Group 9事業部">
+    <div class="marquee-inner" aria-hidden="true">
+      <span class="mq-item"><span class="mq-dot"></span><strong>インフルエンサー事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>クリエイティブ事業部</strong> · AI動画制作</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>デジタルマーケティング</strong> · AIO</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>コンサルティング事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>通信事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>アパレル事業部</strong> · Pylex Legend</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>不動産事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>エンタメ事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>営業代行事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>インフルエンサー事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>クリエイティブ事業部</strong> · AI動画制作</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>デジタルマーケティング</strong> · AIO</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>コンサルティング事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>通信事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>アパレル事業部</strong> · Pylex Legend</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>不動産事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>エンタメ事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>営業代行事業部</strong></span>
+    </div>
+  </div>
+
 
   <div class="stats-bar">
     <div class="stats-inner">
@@ -1134,20 +1263,29 @@
 
 <script>
   // ===== HAMBURGER =====
-  function toggleMenu() {
-    const hamburger = document.getElementById('hamburger');
-    const menu = document.getElementById('mobileMenu');
-    hamburger.classList.toggle('open');
-    menu.classList.toggle('open');
-    document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+  function openHD(){
+    const btn=document.getElementById('h-btn'),dr=document.getElementById('h-drawer'),sc=document.getElementById('h-scrim');
+    dr.classList.add('open');sc.classList.add('open');
+    btn.setAttribute('aria-expanded','true');dr.setAttribute('aria-hidden','false');sc.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    const bars=btn.querySelectorAll('.hbar');
+    bars[0].style.cssText='transform:translateY(7px) rotate(45deg)';
+    bars[1].style.cssText='opacity:0;transform:scaleX(0)';
+    bars[2].style.cssText='transform:translateY(-7px) rotate(-45deg)';
   }
-
-  function mobileNav(pageId, sectionId) {
-    document.getElementById('hamburger').classList.remove('open');
-    document.getElementById('mobileMenu').classList.remove('open');
-    document.body.style.overflow = '';
-    showPage(pageId);
-    if (sectionId) scrollToSection(sectionId);
+  function closeHD(){
+    const btn=document.getElementById('h-btn'),dr=document.getElementById('h-drawer'),sc=document.getElementById('h-scrim');
+    dr.classList.remove('open');sc.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');dr.setAttribute('aria-hidden','true');sc.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    btn.querySelectorAll('.hbar').forEach(b=>b.style.cssText='');
+    btn.focus();
+  }
+  function toggleMenu(){ document.getElementById('h-drawer').classList.contains('open') ? closeHD() : openHD(); }
+  function mobileNav(page,section){
+    closeHD();
+    showPage(page);
+    if(section) setTimeout(()=>scrollToSection(section),50);
   }
 
   // ===== PAGE ROUTING =====
@@ -1190,6 +1328,14 @@
   }
 
   initReveal();
+
+  // Hamburger button
+  document.getElementById('h-btn').addEventListener('click', toggleMenu);
+  // Scrim click
+  document.getElementById('h-scrim').addEventListener('click', closeHD);
+  // Escape key
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeHD(); });
+
 </script>
 </body>
 </html>
