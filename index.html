@@ -661,6 +661,153 @@
     background: rgba(0,0,0,.55) !important; z-index: 9998 !important;
   }
 
+
+  /* ═════════ V2 HOME (AIOページとトーンを統一) ═════════ */
+  .grad{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .ic{width:22px;height:22px;display:block}
+  .ic-sm{width:16px;height:16px;display:inline-block;vertical-align:-3px;flex-shrink:0}
+
+  /* HERO */
+  .hero.hero-v2{min-height:100vh;padding:120px 24px 110px}
+  .hero-v2 .hero-logo{width:min(200px,50vw);margin-bottom:36px}
+  .hero-eyebrow{font-family:var(--font-en);font-size:.74rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#a5b4fc;margin-bottom:22px;animation:fadeUp .8s cubic-bezier(.22,1,.36,1) .5s both}
+  .hero.hero-v2 h1.hero-copy{font-size:clamp(2.1rem,7.2vw,5.8rem);font-weight:700;line-height:1.14;letter-spacing:-.02em;margin-bottom:30px;animation:none}
+  .hc-line{display:block;overflow:hidden;padding-bottom:.08em}
+  .hc-line>span{display:inline-block;animation:hcUp 1s cubic-bezier(.22,1,.36,1) both}
+  .hc-line:nth-child(1)>span{animation-delay:.6s}
+  .hc-line:nth-child(2)>span{animation-delay:.75s}
+  .hc-line:nth-child(3)>span{animation-delay:.9s}
+  @keyframes hcUp{from{transform:translateY(105%);opacity:0}to{transform:translateY(0);opacity:1}}
+  .hero.hero-v2 h1 em.grad{font-style:normal;background:linear-gradient(90deg,#7eb3ff,#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .sp-br{display:none}
+  .hero-en{display:flex;align-items:center;justify-content:center;gap:18px;font-family:var(--font-en);font-size:clamp(1rem,2.2vw,1.45rem);font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:#fff;margin-bottom:30px;animation:fadeUp .8s cubic-bezier(.22,1,.36,1) 1.15s both}
+  .hero-en-rule{display:block;width:48px;height:1px;background:linear-gradient(90deg,transparent,rgba(168,85,247,.8))}
+  .hero-en-rule:last-child{background:linear-gradient(90deg,rgba(79,110,247,.8),transparent)}
+  .hero-v2 .hero-sub{animation-delay:1.3s;font-size:.92rem;max-width:560px}
+  .hero-v2 .hero-actions{animation-delay:1.45s}
+  .hero-v2 a.btn-sub{display:inline-block}
+  .hero-v2 .hero-scroll{display:none}
+
+  /* SECTION BASE */
+  .v2-sec{padding:104px 24px}
+  .v2-gray{background:var(--gray-bg)}
+  .v2-white{background:#fff}
+  .v2-wrap{max-width:1100px;margin:0 auto}
+  .v2-tag{display:inline-block;font-family:var(--font-en);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .v2-tag-light{color:#a5b4fc}
+  .v2-title{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:700;line-height:1.3;color:#0a0a0f;margin-bottom:16px;letter-spacing:-.01em}
+  .v2-lead{font-size:.95rem;color:var(--gray-text);line-height:2;margin-bottom:14px;max-width:560px}
+  .v2-head{margin-bottom:48px}
+  .v2-icon{width:46px;height:46px;border-radius:12px;background:var(--accent-light);color:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .v2-icon-dark{background:rgba(79,110,247,.16);color:#a5b4fc}
+
+  /* ABOUT */
+  .v2-about{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+  .v2-features{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+  .v2-feature{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px 20px;transition:border-color .2s,box-shadow .2s}
+  .v2-feature:hover{border-color:rgba(79,110,247,.45);box-shadow:0 8px 28px rgba(79,110,247,.08)}
+  .v2-feature strong{display:block;font-size:.92rem;font-weight:700;color:#0a0a0f;margin-bottom:4px}
+  .v2-feature span{font-size:.82rem;color:var(--gray-text);line-height:1.8}
+  .v2-diagram{background:var(--black);border-radius:22px;padding:40px 34px;position:relative;overflow:hidden}
+  .v2-diagram::after{content:'';position:absolute;top:-80px;right:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(79,110,247,.2) 0%,transparent 70%);pointer-events:none}
+  .v2-diagram-head{font-family:var(--font-en);font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:28px}
+  .v2-flow{display:flex;gap:16px;align-items:flex-start;margin-bottom:26px;position:relative}
+  .v2-flow:not(:last-of-type)::after{content:'';position:absolute;left:17px;top:40px;width:1px;height:22px;background:linear-gradient(to bottom,rgba(79,110,247,.45),transparent)}
+  .v2-flow-num{width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-en);font-size:.72rem;font-weight:700;background:rgba(79,110,247,.14);color:#93a8ff;border:1px solid rgba(79,110,247,.38)}
+  .v2-flow-num.v2-purple{background:rgba(168,85,247,.14);color:#c084fc;border-color:rgba(168,85,247,.38)}
+  .v2-flow-lbl{font-family:var(--font-en);font-size:.7rem;letter-spacing:.1em;color:rgba(255,255,255,.38);margin-bottom:3px}
+  .v2-flow-txt{font-size:.95rem;color:rgba(255,255,255,.82);line-height:1.6}
+  .v2-flow-txt strong{color:#fff;font-weight:700}
+  .v2-diagram-foot{margin-top:10px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);font-family:var(--font-en);font-size:1.05rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;background:linear-gradient(90deg,#7eb3ff,#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+  /* DIVISIONS */
+  .v2-featured{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+  .v2-feat{display:flex;flex-direction:column;background:linear-gradient(145deg,#0f0f1e,#0a0a0f);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:34px 32px 30px;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+  .v2-feat::after{content:'';position:absolute;bottom:-100px;right:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.16) 0%,transparent 70%);pointer-events:none}
+  .v2-feat:hover,.v2-feat:focus-visible{transform:translateY(-4px);border-color:rgba(79,110,247,.5);box-shadow:0 18px 48px rgba(79,110,247,.18);outline:none}
+  .v2-badge{font-size:.7rem;font-weight:600;color:#c4b5fd;background:rgba(168,85,247,.14);border:1px solid rgba(168,85,247,.32);border-radius:100px;padding:3px 12px}
+  .v2-feat-name{font-size:1.4rem;font-weight:700;color:#fff;margin-bottom:10px;line-height:1.35}
+  .v2-feat-desc{font-size:.88rem;color:rgba(255,255,255,.55);line-height:1.9;margin-bottom:18px}
+  .v2-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-bottom:22px}
+  .v2-chips li{font-size:.78rem;color:#c7d2fe;background:rgba(79,110,247,.12);border:1px solid rgba(79,110,247,.28);border-radius:100px;padding:5px 13px}
+  .v2-divs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .v2-div{display:flex;flex-direction:column;background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px 22px 20px;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+  .v2-div::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));opacity:0;transition:opacity .25s}
+  .v2-div:hover,.v2-div:focus-visible{transform:translateY(-4px);border-color:rgba(79,110,247,.5);box-shadow:0 12px 36px rgba(79,110,247,.12);outline:none}
+  .v2-div:hover::before,.v2-div:focus-visible::before{opacity:1}
+  .v2-div-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;position:relative;z-index:1}
+  .v2-new{font-family:var(--font-en);font-size:.62rem;font-weight:700;letter-spacing:.1em;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:100px;padding:3px 10px}
+  .v2-div-en{font-family:var(--font-en);font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;position:relative;z-index:1}
+  .v2-div-name{font-size:.98rem;font-weight:700;color:#0a0a0f;margin-bottom:8px;line-height:1.4}
+  .v2-div-desc{font-size:.8rem;color:var(--gray-text);line-height:1.8;margin-bottom:16px}
+  .v2-more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:600;color:var(--accent);position:relative;z-index:1}
+  .v2-more .ic-sm{transition:transform .2s}
+  .v2-div:hover .v2-more .ic-sm,.v2-feat:hover .v2-more .ic-sm{transform:translateX(4px)}
+  .v2-more-light{color:#a5b4fc}
+
+  /* RECRUIT TEASER */
+  .v2-recruit{display:flex;align-items:center;justify-content:space-between;gap:32px;background:linear-gradient(135deg,#0f0f1e,#0a0a0f);border:1px solid rgba(79,110,247,.2);border-radius:24px;padding:52px 52px;position:relative;overflow:hidden}
+  .v2-recruit::after{content:'';position:absolute;top:-120px;left:30%;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(79,110,247,.16) 0%,transparent 70%);pointer-events:none}
+  .v2-recruit>*{position:relative;z-index:1}
+  .v2-recruit-title{font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:700;color:#fff;line-height:1.35;margin-bottom:12px}
+  .v2-recruit-text{font-size:.9rem;color:rgba(255,255,255,.55);line-height:1.9;max-width:520px}
+  .v2-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:15px 30px;border-radius:10px;font-size:.92rem;font-weight:600;text-decoration:none;white-space:nowrap;box-shadow:0 8px 28px rgba(79,110,247,.35);transition:transform .2s,box-shadow .2s}
+  .v2-btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(79,110,247,.5)}
+  .v2-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:rgba(255,255,255,.05);color:rgba(255,255,255,.85);padding:15px 30px;border-radius:10px;font-size:.9rem;font-weight:500;text-decoration:none;border:1px solid rgba(255,255,255,.14);transition:background .2s,border-color .2s}
+  .v2-btn-ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
+
+  /* CONTACT */
+  .v2-contact{background:var(--black);padding:110px 24px;position:relative;overflow:hidden;text-align:center}
+  .v2-contact::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 40%,rgba(79,110,247,.12) 0%,transparent 70%);pointer-events:none}
+  .v2-contact-inner{position:relative}
+  .v2-contact-title{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:700;color:#fff;line-height:1.3;margin-bottom:14px}
+  .v2-contact-text{font-size:.92rem;color:rgba(255,255,255,.5);line-height:1.9;margin-bottom:38px}
+  .v2-contact-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+  /* FOOTER */
+  footer.v2-footer{background:#06060a;border-top:1px solid rgba(255,255,255,.06);padding:48px 24px;text-align:center;display:block}
+  .v2-footer .footer-logo{margin-bottom:18px}
+  .v2-footer-links{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;margin-bottom:20px;position:static !important;height:auto !important;background:none !important;border:none !important;padding:0 !important}
+  .v2-footer-links a{color:rgba(255,255,255,.5);font-size:.82rem;text-decoration:none;cursor:pointer;font-family:var(--font-en)}
+  .v2-footer-links a:hover{color:#fff}
+  .v2-footer p{color:rgba(255,255,255,.28);font-size:.74rem}
+
+  /* DETAIL PAGES — tone match */
+  .detail-body{max-width:1100px}
+  .detail-point{background:#fff;border:1px solid var(--border);border-radius:14px;transition:border-color .2s,box-shadow .2s,transform .2s}
+  .detail-point:hover{border-color:rgba(79,110,247,.45);box-shadow:0 10px 30px rgba(79,110,247,.1);transform:translateY(-2px)}
+  .detail-cta{border:1px solid rgba(79,110,247,.2)}
+  .v2-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+  .v2-step{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 20px}
+  .v2-step-num{font-family:var(--font-en);font-size:.66rem;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+  .v2-step strong{font-size:.95rem;font-weight:700;color:#0a0a0f}
+  .v2-step>span:last-child{font-size:.8rem;color:var(--gray-text);line-height:1.8}
+
+  @media (max-width:960px){
+    .v2-divs{grid-template-columns:repeat(2,1fr)}
+    .v2-about{grid-template-columns:1fr;gap:44px}
+    .v2-steps{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .sp-br{display:inline}
+    .hero.hero-v2{min-height:auto;padding:110px 20px 80px}
+    .v2-sec{padding:72px 20px}
+    .v2-featured{grid-template-columns:1fr}
+    .v2-recruit{flex-direction:column;align-items:flex-start;padding:38px 26px}
+    .v2-contact{padding:80px 20px}
+    .v2-contact-btns{flex-direction:column;align-items:stretch}
+    .hero-en{gap:12px;letter-spacing:.24em}
+    .hero-en-rule{width:24px}
+  }
+  @media (max-width:520px){
+    .v2-divs{grid-template-columns:1fr}
+    .v2-steps{grid-template-columns:1fr}
+    .v2-feat{padding:28px 24px 24px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .hc-line>span{animation:none}
+  }
+
 </style>
 </head>
 <body>
@@ -677,6 +824,7 @@
         <li><a id="hn-div"   onclick="showPage('home'); scrollToSection('divisions');">事業紹介</a></li>
         <li><a id="hn-mem"   onclick="showPage('member');">Member</a></li>
         <li><a href="aio.html">AIO</a></li>
+        <li><a href="recruit.html">Recruit</a></li>
         <li><a id="hn-con"   onclick="showPage('home'); scrollToSection('contact');">Contact</a></li>
       </ul>
     </nav>
@@ -694,6 +842,7 @@
   <a onclick="closeHD(); showPage('home'); scrollToSection('divisions');">事業紹介</a>
   <a onclick="closeHD(); showPage('member');">Member</a>
   <a href="aio.html">AIO</a>
+  <a href="recruit.html">Recruit</a>
   <a onclick="closeHD(); showPage('home'); scrollToSection('contact');">Contact</a>
   <div class="drawer-foot"><a onclick="closeHD(); showPage('home'); scrollToSection('contact');">お問い合わせ →</a></div>
 </nav>
@@ -702,218 +851,204 @@
 <!-- ========== HOME PAGE ========== -->
 <div id="page-home" class="page active">
 
-  <section class="hero">
-    <img class="hero-logo" src="logo.png" alt="Pylex">
-    <p class="hero-tag">SNS × Marketing × Monetization</p>
-    <h1>デジタルで、<br>ビジネスの<span class="grad">新しい当たり前</span>を<br>つくる。</h1>
-    <p class="hero-sub">Pylex Groupは、SNSマーケティングを中心に複数の事業を展開するスタートアップ企業です。若年層へのリーチ力とスピード感のある実行力を強みに、デジタル領域での収益化・集客支援を行っています。</p>
+  <section class="hero hero-v2">
+    <img class="hero-logo" src="logo.png" alt="Pylex Group">
+    <p class="hero-eyebrow">Our Mission</p>
+    <h1 class="hero-copy">
+      <span class="hc-line"><span>デジタルで、</span></span>
+      <span class="hc-line"><span>ビジネスの<br class="sp-br"><em class="grad">新しい当たり前</em>を</span></span>
+      <span class="hc-line"><span>つくる。</span></span>
+    </h1>
+    <p class="hero-en"><span class="hero-en-rule"></span>Redefine Normal.<span class="hero-en-rule"></span></p>
+    <p class="hero-sub">Pylex Groupは、SNSマーケティングを中心に10の事業を展開するスタートアップです。若年層へのリーチ力とスピード感のある実行力で、デジタル領域の集客と収益化を支援します。</p>
     <div class="hero-actions">
       <button class="btn-main" onclick="scrollToSection('divisions')">事業紹介を見る</button>
-      <button class="btn-sub" onclick="scrollToSection('contact')">お問い合わせ</button>
+      <a class="btn-sub" href="recruit.html">採用情報</a>
     </div>
     <div class="hero-scroll"><div class="scroll-dot"></div><span>Scroll</span></div>
   </section>
   <!-- MARQUEE -->
-  <div class="marquee-belt" role="marquee" aria-label="Pylex Group 9事業部">
+  <div class="marquee-belt" role="marquee" aria-label="Pylex Group 10事業部">
     <div class="marquee-inner" aria-hidden="true">
-      <span class="mq-item"><span class="mq-dot"></span><strong>インフルエンサー事業部</strong></span>
       <span class="mq-item"><span class="mq-dot"></span><strong>クリエイティブ事業部</strong> · AI動画制作</span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>デジタルマーケティング</strong> · AIO</span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>コンサルティング事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>デジタルマーケティング事業部</strong> · AIO</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>テレアポ事業部</strong></span>
       <span class="mq-item"><span class="mq-dot"></span><strong>通信事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>営業代行事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>コンサルティング事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>インフルエンサー事業部</strong></span>
       <span class="mq-item"><span class="mq-dot"></span><strong>アパレル事業部</strong> · Pylex Legend</span>
       <span class="mq-item"><span class="mq-dot"></span><strong>不動産事業部</strong></span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>エンタメ事業部</strong></span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>営業代行事業部</strong></span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>インフルエンサー事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>エンターテイメント事業部</strong></span>
       <span class="mq-item"><span class="mq-dot"></span><strong>クリエイティブ事業部</strong> · AI動画制作</span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>デジタルマーケティング</strong> · AIO</span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>コンサルティング事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>デジタルマーケティング事業部</strong> · AIO</span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>テレアポ事業部</strong></span>
       <span class="mq-item"><span class="mq-dot"></span><strong>通信事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>営業代行事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>コンサルティング事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>インフルエンサー事業部</strong></span>
       <span class="mq-item"><span class="mq-dot"></span><strong>アパレル事業部</strong> · Pylex Legend</span>
       <span class="mq-item"><span class="mq-dot"></span><strong>不動産事業部</strong></span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>エンタメ事業部</strong></span>
-      <span class="mq-item"><span class="mq-dot"></span><strong>営業代行事業部</strong></span>
+      <span class="mq-item"><span class="mq-dot"></span><strong>エンターテイメント事業部</strong></span>
     </div>
   </div>
 
-
   <div class="stats-bar">
     <div class="stats-inner">
-      <div class="stat-item reveal"><div class="stat-num">9+</div><div class="stat-label">事業部門</div></div>
-      <div class="stat-item reveal reveal-delay-1"><div class="stat-num">30K</div><div class="stat-label">対応インフルエンサー規模</div></div>
-      <div class="stat-item reveal reveal-delay-2"><div class="stat-num">SNS</div><div class="stat-label">マーケティングを軸に</div></div>
+      <div class="stat-item reveal"><div class="stat-num">10</div><div class="stat-label">事業部門</div></div>
+      <div class="stat-item reveal reveal-delay-1"><div class="stat-num">AI</div><div class="stat-label">を軸にした事業展開</div></div>
+      <div class="stat-item reveal reveal-delay-2"><div class="stat-num">SNS</div><div class="stat-label">マーケティングが原点</div></div>
       <div class="stat-item reveal reveal-delay-3"><div class="stat-num">∞</div><div class="stat-label">成長の可能性</div></div>
     </div>
   </div>
 
-  <section class="light" id="about">
-    <div class="section-wrap">
-      <div class="about-grid">
-        <div class="reveal-left">
-          <p class="section-label">About</p>
-          <h2 class="section-title">Pylex Groupについて</h2>
-          <p style="font-size:0.88rem;color:var(--gray-text);line-height:2.1;margin-bottom:14px;">「SNS × マーケティング × 収益化」を軸に、複数の事業を横断的に連携させています。各事業は独立しながらも相互にシナジーを生み出し、企業や個人の収益最大化を支援します。</p>
-          <p style="font-size:0.88rem;color:var(--gray-text);line-height:2.1;">現在は少人数チームでスピーディーに事業を拡大中。将来的には大規模なマーケティング会社として成長することを目標としています。</p>
-          <div class="feature-list">
-            <div class="feature-item"><div class="f-icon">🚀</div><div><strong>スピードと実行力</strong><span>トライアンドエラーを繰り返しながら事業を高速で拡大。アイデアをすぐにかたちにします。</span></div></div>
-            <div class="feature-item"><div class="f-icon">🔗</div><div><strong>事業横断のシナジー</strong><span>各事業が連携し合い、グループ全体として最大の効果を生み出します。</span></div></div>
-            <div class="feature-item"><div class="f-icon">📱</div><div><strong>若年層へのリーチ</strong><span>SNSを活用した集客・収益化を得意とし、デジタルネイティブな市場を攻略します。</span></div></div>
-          </div>
+  <section class="v2-sec v2-gray" id="about">
+    <div class="v2-wrap v2-about">
+      <div class="reveal">
+        <p class="v2-tag">About</p>
+        <h2 class="v2-title">Pylex Groupについて</h2>
+        <p class="v2-lead">「SNS × マーケティング × 収益化」を軸に、10の事業を横断的に連携させています。各事業は独立しながらも相互にシナジーを生み、企業や個人の収益最大化を支援します。</p>
+        <p class="v2-lead">少人数のチームでスピーディーに事業を拡大中。将来は大規模なマーケティング会社になることを目指しています。</p>
+        <div class="v2-features">
+          <div class="v2-feature"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><div><strong>スピードと実行力</strong><span>トライアンドエラーを高速で繰り返し、アイデアをすぐにかたちにします。</span></div></div>
+          <div class="v2-feature"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><div><strong>事業横断のシナジー</strong><span>各事業が連携し、グループ全体として最大の効果を生み出します。</span></div></div>
+          <div class="v2-feature"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><strong>若年層へのリーチ</strong><span>SNSを活用した集客と収益化で、デジタルネイティブな市場を攻略します。</span></div></div>
         </div>
-        <div class="reveal-right">
-          <div class="about-img-wrap">
-            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80" alt="チームワーク" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-            <div class="about-img-placeholder" style="display:none;">🌐</div>
-          </div>
-        </div>
+      </div>
+      <div class="v2-diagram reveal reveal-delay-1" aria-label="Pylex Groupの事業モデル">
+        <p class="v2-diagram-head">Business Model</p>
+        <div class="v2-flow"><span class="v2-flow-num">01</span><div><p class="v2-flow-lbl">SNS</p><p class="v2-flow-txt">若年層に届く発信力で、人を<strong>集める</strong></p></div></div>
+        <div class="v2-flow"><span class="v2-flow-num">02</span><div><p class="v2-flow-lbl">MARKETING</p><p class="v2-flow-txt">データとAIで、成果を<strong>伸ばす</strong></p></div></div>
+        <div class="v2-flow"><span class="v2-flow-num v2-purple">03</span><div><p class="v2-flow-lbl">MONETIZATION</p><p class="v2-flow-txt">収益化まで一気通貫で、価値に<strong>変える</strong></p></div></div>
+        <p class="v2-diagram-foot">Redefine Normal.</p>
       </div>
     </div>
   </section>
 
-  <section class="gray" id="divisions">
-    <div class="section-wrap">
-      <div class="div-header reveal">
+  <section class="v2-sec v2-white" id="divisions">
+    <div class="v2-wrap">
+      <div class="v2-head reveal">
+        <p class="v2-tag">Divisions</p>
+        <h2 class="v2-title">10の事業で、<span class="grad">新しい当たり前</span>をつくる</h2>
+        <p class="v2-lead">中心はAIを活用したクリエイティブ事業部とデジタルマーケティング事業部。カードを選ぶと各事業部の詳細を見られます。</p>
+      </div>
+      <div class="v2-featured">
+        <article class="v2-feat reveal reveal-delay-1" onclick="showDetail('creative')" tabindex="0" role="link" aria-label="クリエイティブ事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg></span><span class="v2-badge">主力事業</span></div>
+          <p class="v2-div-en">Creative</p>
+          <h3 class="v2-feat-name">クリエイティブ事業部</h3>
+          <p class="v2-feat-desc">AIを最大限に活用し、他にはできない唯一無二のクリエイティブと収益モデルをつくります。</p>
+          <ul class="v2-chips"><li>AI動画制作</li><li>AI × SNS運用代行</li><li>AI × 物販</li></ul>
+          <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-feat reveal reveal-delay-2" onclick="showDetail('digital')" tabindex="0" role="link" aria-label="デジタルマーケティング事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="v2-badge">主力事業</span></div>
+          <p class="v2-div-en">Digital Marketing</p>
+          <h3 class="v2-feat-name">デジタルマーケティング事業部</h3>
+          <p class="v2-feat-desc">アフィリエイトで培ったノウハウを軸に、AI検索最適化（AIO）まで手がけます。</p>
+          <ul class="v2-chips"><li>アフィリエイト</li><li>AIO（AI検索最適化）</li></ul>
+          <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+      </div>
+      <div class="v2-divs">
+        <article class="v2-div reveal reveal-delay-1" onclick="showDetail('telecom')" tabindex="0" role="link" aria-label="通信事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span></div>
+          <p class="v2-div-en">Telecom</p>
+          <h3 class="v2-div-name">通信事業部</h3>
+          <p class="v2-div-desc">イオンモール等でのイベント運営と通信契約営業。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-2" onclick="showDetail('telemarketing')" tabindex="0" role="link" aria-label="テレアポ事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="v2-new">NEW</span></div>
+          <p class="v2-div-en">Telemarketing</p>
+          <h3 class="v2-div-name">テレアポ事業部</h3>
+          <p class="v2-div-desc">電話で企業に直接アプローチし、無料支援からグループ事業へつなぐ。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('sales')" tabindex="0" role="link" aria-label="営業代行事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span></div>
+          <p class="v2-div-en">Sales Agency</p>
+          <h3 class="v2-div-name">営業代行事業部</h3>
+          <p class="v2-div-desc">訪問販売を中心とした営業代行。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('consulting')" tabindex="0" role="link" aria-label="コンサルティング事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span></div>
+          <p class="v2-div-en">Consulting</p>
+          <h3 class="v2-div-name">コンサルティング事業部</h3>
+          <p class="v2-div-desc">実践で得たノウハウを法人・個人向けに教育・コンサルティング。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-1" onclick="showDetail('influencer')" tabindex="0" role="link" aria-label="インフルエンサー事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></div>
+          <p class="v2-div-en">Influencer</p>
+          <h3 class="v2-div-name">インフルエンサー事業部</h3>
+          <p class="v2-div-desc">マイクロインフルエンサーを中心に企業とのベストマッチングを実現。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-2" onclick="showDetail('apparel')" tabindex="0" role="link" aria-label="アパレル事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg></span></div>
+          <p class="v2-div-en">Pylex Legend</p>
+          <h3 class="v2-div-name">アパレル事業部</h3>
+          <p class="v2-div-desc">独自ブランド「Pylex Legend」を運営。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('realestate')" tabindex="0" role="link" aria-label="不動産事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span></div>
+          <p class="v2-div-en">Real Estate</p>
+          <h3 class="v2-div-name">不動産事業部</h3>
+          <p class="v2-div-desc">不動産仲介から将来的には売買事業へ展開。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('entertainment')" tabindex="0" role="link" aria-label="エンターテイメント事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span></div>
+          <p class="v2-div-en">Entertainment</p>
+          <h3 class="v2-div-name">エンターテイメント事業部</h3>
+          <p class="v2-div-desc">イベント・クラブ運営から大規模フェスへ。</p>
+          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="v2-sec v2-gray" id="recruit-teaser">
+    <div class="v2-wrap">
+      <div class="v2-recruit reveal">
         <div>
-          <p class="section-label">Divisions</p>
-          <h2 class="section-title">事業紹介</h2>
+          <p class="v2-tag v2-tag-light">Recruit</p>
+          <h2 class="v2-recruit-title">一緒に、<span class="grad">新しい当たり前</span>をつくろう。</h2>
+          <p class="v2-recruit-text">年齢や経歴よりも、行動量と成果で評価するチームです。事業部ごとに仲間を募集しています。</p>
         </div>
-        <p class="section-desc" style="max-width:260px;text-align:right;font-size:0.8rem;">各カードをタップすると詳細をご覧いただけます。</p>
-      </div>
-      <div class="divisions-grid">
-
-        <div class="div-card reveal reveal-delay-1" onclick="showDetail('influencer')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#1a1a2e,#302b63);">👥</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">👥</div><div class="div-name">インフルエンサー事業部</div></div>
-            <p class="div-desc">マイクロインフルエンサーを中心に企業とのベストマッチングを実現。</p>
-            <span class="div-tag">Influencer</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-2" onclick="showDetail('creative')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1536240478700-b869ad10a2ab?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#0f2027,#2c5364);">🎬</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">🎬</div><div class="div-name">クリエイティブ事業部</div></div>
-            <p class="div-desc">AI動画制作・AI×SNS運用代行・AI×物販など、AIを活用した事業を展開。</p>
-            <span class="div-tag">Creative</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-3" onclick="showDetail('digital')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#134e5e,#71b280);">📊</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">📊</div><div class="div-name">デジタルマーケティング事業部</div></div>
-            <p class="div-desc">アフィリエイト事業・AIO（AI Optimization）事業を展開。</p>
-            <span class="div-tag">Digital Marketing</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-1" onclick="showDetail('consulting')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#1a1a2e,#4f6ef7);">💡</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">💡</div><div class="div-name">コンサルティング事業部</div></div>
-            <p class="div-desc">得たノウハウを法人・個人向けに教育・コンサルティング。</p>
-            <span class="div-tag">Consulting</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-2" onclick="showDetail('sales')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#232526,#414345);">📡</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">📡</div><div class="div-name">営業代行事業部</div></div>
-            <p class="div-desc">訪問営業を中心とした通信回線の営業代行。</p>
-            <span class="div-tag">Sales Agency</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-3" onclick="showDetail('apparel')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#2c003e,#8e0e00);">👗</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">👗</div><div class="div-name">アパレル事業部</div></div>
-            <p class="div-desc">独自ブランド「Pylex Legend」を運営。</p>
-            <span class="div-tag">Pylex Legend</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-1" onclick="showDetail('realestate')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#1a1a2e,#2d4a8a);">🏙️</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">🏙️</div><div class="div-name">不動産事業部</div></div>
-            <p class="div-desc">不動産仲介から将来的には売買事業へ展開。</p>
-            <span class="div-tag">Real Estate</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-2" onclick="showDetail('entertainment')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#1f003e,#9b00d3);">🎭</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">🎭</div><div class="div-name">エンターテイメント事業部</div></div>
-            <p class="div-desc">イベント・クラブ運営から大規模フェスへ。</p>
-            <span class="div-tag">Entertainment</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
-        <div class="div-card reveal reveal-delay-3" onclick="showDetail('telecom')">
-          <img class="div-card-img" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=75" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="div-card-img-placeholder" style="display:none;background:linear-gradient(135deg,#0f2460,#1a4a9e);">📶</div>
-          <div class="div-card-body">
-            <div class="div-card-head"><div class="div-icon">📶</div><div class="div-name">通信事業部</div></div>
-            <p class="div-desc">イオンモール等でのイベント運営と通信契約営業。</p>
-            <span class="div-tag">Telecom</span><br>
-            <span class="div-more">詳細を見る</span>
-          </div>
-        </div>
-
+        <a class="v2-btn-primary" href="recruit.html">採用情報を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
     </div>
   </section>
 
-  <section class="light" id="contact">
-    <div class="contact-wrap">
-      <div class="contact-box reveal-scale">
-        <h2>お問い合わせ</h2>
-        <p>事業提携・インフルエンサー登録・お仕事のご依頼など、<br>お気軽にご連絡ください。</p>
-        <div class="contact-buttons">
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSd6LQLi4PZQ5d5HSWn2DF-b30qfJHWL7gsieA2Q8dfWbPLMEw/viewform?usp=header" target="_blank" class="contact-btn google">
-            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-            Googleフォームで問い合わせる
-          </a>
-          <p class="divider-text">または</p>
-          <a href="mailto:info.pylexlegend@gmail.com" class="contact-btn mail">
-            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-            info.pylexlegend@gmail.com
-          </a>
-          <p class="divider-text">SNSでも受け付けています</p>
-          <a href="https://www.instagram.com/pylexgroup.jp" target="_blank" class="contact-btn insta">
-            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            InstagramのDMで問い合わせる
-          </a>
-        </div>
+  <section class="v2-contact" id="contact">
+    <div class="v2-wrap v2-contact-inner reveal">
+      <p class="v2-tag v2-tag-light">Contact</p>
+      <h2 class="v2-contact-title">まずは気軽に、<span class="grad">ご相談ください</span></h2>
+      <p class="v2-contact-text">事業提携・インフルエンサー登録・お仕事のご依頼など、お気軽にご連絡ください。</p>
+      <div class="v2-contact-btns">
+        <a class="v2-btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd6LQLi4PZQ5d5HSWn2DF-b30qfJHWL7gsieA2Q8dfWbPLMEw/viewform?usp=header" target="_blank" rel="noopener"><svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg> Googleフォームで問い合わせる</a>
+        <a class="v2-btn-ghost" href="mailto:info.pylexlegend@gmail.com"><svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info.pylexlegend@gmail.com</a>
+        <a class="v2-btn-ghost" href="https://www.instagram.com/pylexgroup.jp" target="_blank" rel="noopener"><svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> InstagramのDMで問い合わせる</a>
       </div>
     </div>
   </section>
 
-  <footer>
+  <footer class="v2-footer">
     <div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div>
-    <p>© 2025 Pylex Group. All rights reserved.</p>
+    <nav class="v2-footer-links" aria-label="フッター">
+      <a onclick="showPage('home'); scrollToSection('about');">About</a>
+      <a onclick="showPage('home'); scrollToSection('divisions');">事業紹介</a>
+      <a href="aio.html">AIO</a>
+      <a href="recruit.html">Recruit</a>
+      <a onclick="showPage('home'); scrollToSection('contact');">Contact</a>
+    </nav>
+    <p>© 2026 Pylex Group. All rights reserved.</p>
   </footer>
+
 </div>
 
 
@@ -955,7 +1090,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: CREATIVE ========== -->
@@ -996,7 +1131,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: DIGITAL MARKETING ========== -->
@@ -1038,7 +1173,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: CONSULTING ========== -->
@@ -1079,7 +1214,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: SALES ========== -->
@@ -1120,7 +1255,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: APPAREL ========== -->
@@ -1161,7 +1296,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: REAL ESTATE ========== -->
@@ -1202,7 +1337,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: ENTERTAINMENT ========== -->
@@ -1243,7 +1378,7 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 <!-- ========== DETAIL: TELECOM ========== -->
@@ -1284,7 +1419,51 @@
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
+</div>
+
+
+<!-- ========== DETAIL: TELEMARKETING ========== -->
+<div id="page-detail-telemarketing" class="page">
+  <div class="detail-hero">
+    <div class="detail-hero-inner">
+      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
+      <p class="detail-tag">Telemarketing · New</p>
+      <h1 class="detail-title">テレアポ<span class="grad">事業部</span></h1>
+      <p class="detail-subtitle">電話で企業に直接アプローチし、無料の支援を入口にグループの事業へつなぐ</p>
+    </div>
+  </div>
+  <div class="detail-body">
+    <div class="detail-section reveal">
+      <h2 class="detail-section-title">事業概要</h2>
+      <p class="detail-text">2026年に立ち上げた、Pylex Groupの新しい営業部隊です。テレアポチームが企業に電話でアプローチし、無料のコンサルティングやInstagram運用を提案して実際に支援します。支援の中でAIO（AI検索最適化）なども組み合わせ、成果を見ていただいたうえでグループの有料サービスへとつなげます。</p>
+    </div>
+    <div class="detail-section reveal">
+      <h2 class="detail-section-title">営業の流れ</h2>
+      <div class="v2-steps">
+        <div class="v2-step"><span class="v2-step-num">STEP 1</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><strong>テレアポ</strong><span>テレアポチームが企業に電話でアプローチします。</span></div>
+        <div class="v2-step"><span class="v2-step-num">STEP 2</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><strong>無料で支援</strong><span>無料コンサル・Instagram運用を提案し、本当に実行します。</span></div>
+        <div class="v2-step"><span class="v2-step-num">STEP 3</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span><strong>AIOも組み合わせる</strong><span>支援の中でAI検索最適化もセットで進めます。</span></div>
+        <div class="v2-step"><span class="v2-step-num">STEP 4</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><strong>有料サービスへ</strong><span>成果をもとに、AIO・コンサル・SNS運用代行をご提案します。</span></div>
+      </div>
+    </div>
+    <div class="detail-section reveal">
+      <h2 class="detail-section-title">特徴</h2>
+      <div class="detail-points">
+        <div class="detail-point reveal reveal-delay-1"><strong>📞 電話で直接届ける</strong><span>広告やSNSでは届きにくい企業の決裁者に、電話で直接アプローチします。</span></div>
+        <div class="detail-point reveal reveal-delay-2"><strong>🤝 まず無料で結果を見せる</strong><span>最初に無料で支援を行い、信頼を得てから本格的なご提案をします。</span></div>
+        <div class="detail-point reveal reveal-delay-3"><strong>🔗 グループ事業への入口</strong><span>AIO・コンサルティング・SNS運用代行など、グループ全体の事業につなげます。</span></div>
+        <div class="detail-point reveal reveal-delay-4"><strong>📈 データで改善し続ける</strong><span>架電数やアポ率を記録し、トークや対象リストを継続的に改善します。</span></div>
+      </div>
+    </div>
+    <div class="detail-cta reveal">
+      <h3>テレアポ事業部では仲間を募集中です</h3>
+      <p>サービスについてのご相談、テレアポスタッフへのご応募はこちらから。</p>
+      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+      <a class="btn-main" href="recruit.html" style="display:inline-block;text-decoration:none;margin-left:8px;">採用情報を見る</a>
+    </div>
+  </div>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 
@@ -1322,7 +1501,7 @@
       </div>
     </div>
   </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2025 Pylex Group. All rights reserved.</p></footer>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
 
@@ -1393,6 +1572,7 @@
   }
 
   initReveal();
+  document.querySelectorAll('[role="link"][onclick]').forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}}));
 
   // Hamburger button
   document.getElementById('h-btn').addEventListener('click', toggleMenu);
