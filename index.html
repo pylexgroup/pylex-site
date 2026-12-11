@@ -808,6 +808,53 @@
     .hc-line>span{animation:none}
   }
 
+
+  /* ═════════ V3: 主力5事業部 + 事業部ページ ═════════ */
+  .v2-featured{grid-template-columns:repeat(6,1fr)}
+  .v2-feat-0,.v2-feat-1{grid-column:span 3}
+  .v2-feat-2,.v2-feat-3,.v2-feat-4{grid-column:span 2}
+  .v2-feat-2 .v2-feat-name,.v2-feat-3 .v2-feat-name,.v2-feat-4 .v2-feat-name{font-size:1.2rem}
+  .v2-badges{display:flex;gap:6px;align-items:center}
+  .v2-sub-head{font-size:.82rem;font-weight:700;color:var(--gray-text);margin:40px 0 16px;letter-spacing:.04em}
+  .v2-divs{grid-template-columns:repeat(5,1fr)}
+
+  .dv-body{max-width:1100px;margin:0 auto;padding:40px 40px 88px}
+  .dv-sec{display:grid;grid-template-columns:240px 1fr;gap:48px;padding:56px 0;border-bottom:1px solid var(--border)}
+  .dv-sec[hidden]{display:none}
+  .dv-side .v2-tag{margin-bottom:8px}
+  .dv-h{font-size:1.5rem;font-weight:700;color:#0a0a0f;line-height:1.35}
+  .dv-text p{font-size:1rem;color:#333;line-height:2.1;margin-bottom:18px}
+  .dv-text p:last-child{margin-bottom:0}
+  .dv-list{list-style:none;display:flex;flex-direction:column}
+  .dv-item{display:flex;gap:22px;padding:22px 0;border-top:1px solid var(--border)}
+  .dv-item:first-child{border-top:none;padding-top:4px}
+  .dv-num{font-family:var(--font-en);font-size:.85rem;font-weight:700;color:var(--accent);min-width:28px;padding-top:3px}
+  .dv-item h3{font-size:1.08rem;font-weight:700;color:#0a0a0f;margin-bottom:6px}
+  .dv-item p{font-size:.92rem;color:var(--gray-text);line-height:1.95}
+  .dv-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .dv-photo{margin:0;border-radius:14px;overflow:hidden;background:var(--gray-bg)}
+  .dv-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .dv-photo figcaption{font-size:.8rem;color:var(--gray-text);padding:10px 14px}
+  .dv-body .detail-cta{margin-top:64px}
+
+  @media (max-width:960px){
+    .v2-featured{grid-template-columns:1fr 1fr}
+    .v2-feat-0,.v2-feat-1,.v2-feat-2,.v2-feat-3,.v2-feat-4{grid-column:span 1}
+    .v2-feat-4{grid-column:span 2}
+    .v2-divs{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .dv-body{padding:16px 20px 64px}
+    .dv-sec{grid-template-columns:1fr;gap:20px;padding:40px 0}
+    .dv-photos{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .v2-featured{grid-template-columns:1fr}
+    .v2-feat-4{grid-column:span 1}
+  }
+  @media (max-width:520px){.v2-divs{grid-template-columns:1fr}}
+
+  .nw{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -930,81 +977,85 @@
       <div class="v2-head reveal">
         <p class="v2-tag">Divisions</p>
         <h2 class="v2-title">10の事業で、<span class="grad">新しい当たり前</span>をつくる</h2>
-        <p class="v2-lead">中心はAIを活用したクリエイティブ事業部とデジタルマーケティング事業部。カードを選ぶと各事業部の詳細を見られます。</p>
+        <p class="v2-lead">主力はクリエイティブ・デジタルマーケティング・通信・テレアポ・営業代行の5事業部です。カードを選ぶと、各事業部の詳しい内容を見られます。</p>
       </div>
       <div class="v2-featured">
-        <article class="v2-feat reveal reveal-delay-1" onclick="showDetail('creative')" tabindex="0" role="link" aria-label="クリエイティブ事業部の詳細">
-          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg></span><span class="v2-badge">主力事業</span></div>
+        <article class="v2-feat v2-feat-0 reveal reveal-delay-1" onclick="showDetail('creative')" tabindex="0" role="link" aria-label="クリエイティブ事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg></span><span class="v2-badges"><span class="v2-badge">主力事業</span></span></div>
           <p class="v2-div-en">Creative</p>
-          <h3 class="v2-feat-name">クリエイティブ事業部</h3>
-          <p class="v2-feat-desc">AIを最大限に活用し、他にはできない唯一無二のクリエイティブと収益モデルをつくります。</p>
+          <h3 class="v2-feat-name">クリエイティブ<span class="nw">事業部</span></h3>
+          <p class="v2-feat-desc">AIを使った動画制作を軸に、SNS運用代行と物販まで手がけます。</p>
           <ul class="v2-chips"><li>AI動画制作</li><li>AI × SNS運用代行</li><li>AI × 物販</li></ul>
           <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-feat reveal reveal-delay-2" onclick="showDetail('digital')" tabindex="0" role="link" aria-label="デジタルマーケティング事業部の詳細">
-          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="v2-badge">主力事業</span></div>
+        <article class="v2-feat v2-feat-1 reveal reveal-delay-2" onclick="showDetail('digital')" tabindex="0" role="link" aria-label="デジタルマーケティング事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="v2-badges"><span class="v2-badge">主力事業</span></span></div>
           <p class="v2-div-en">Digital Marketing</p>
-          <h3 class="v2-feat-name">デジタルマーケティング事業部</h3>
-          <p class="v2-feat-desc">アフィリエイトで培ったノウハウを軸に、AI検索最適化（AIO）まで手がけます。</p>
+          <h3 class="v2-feat-name">デジタルマーケティング<span class="nw">事業部</span></h3>
+          <p class="v2-feat-desc">SNSでのアフィリエイトと、AI検索で選ばれるための最適化（AIO）を行います。</p>
           <ul class="v2-chips"><li>アフィリエイト</li><li>AIO（AI検索最適化）</li></ul>
           <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-      </div>
-      <div class="v2-divs">
-        <article class="v2-div reveal reveal-delay-1" onclick="showDetail('telecom')" tabindex="0" role="link" aria-label="通信事業部の詳細">
-          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span></div>
+        <article class="v2-feat v2-feat-2 reveal reveal-delay-3" onclick="showDetail('telecom')" tabindex="0" role="link" aria-label="通信事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span><span class="v2-badges"><span class="v2-badge">主力事業</span></span></div>
           <p class="v2-div-en">Telecom</p>
-          <h3 class="v2-div-name">通信事業部</h3>
-          <p class="v2-div-desc">イオンモール等でのイベント運営と通信契約営業。</p>
-          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <h3 class="v2-feat-name">通信<span class="nw">事業部</span></h3>
+          <p class="v2-feat-desc">商業施設でイベントを開き、携帯のSIM・端末をご案内します。</p>
+          <ul class="v2-chips"><li>イベント運営</li><li>SIM・端末の契約</li></ul>
+          <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-2" onclick="showDetail('telemarketing')" tabindex="0" role="link" aria-label="テレアポ事業部の詳細">
-          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="v2-new">NEW</span></div>
+        <article class="v2-feat v2-feat-3 reveal reveal-delay-1" onclick="showDetail('telemarketing')" tabindex="0" role="link" aria-label="テレアポ事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="v2-badges"><span class="v2-new">NEW</span><span class="v2-badge">主力事業</span></span></div>
           <p class="v2-div-en">Telemarketing</p>
-          <h3 class="v2-div-name">テレアポ事業部</h3>
-          <p class="v2-div-desc">電話で企業に直接アプローチし、無料支援からグループ事業へつなぐ。</p>
-          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <h3 class="v2-feat-name">テレアポ<span class="nw">事業部</span></h3>
+          <p class="v2-feat-desc">電話で企業にアプローチし、無料の支援からグループの事業へつなげます。</p>
+          <ul class="v2-chips"><li>テレアポ</li><li>無料コンサル</li><li>AIO</li></ul>
+          <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('sales')" tabindex="0" role="link" aria-label="営業代行事業部の詳細">
-          <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span></div>
+        <article class="v2-feat v2-feat-4 reveal reveal-delay-2" onclick="showDetail('sales')" tabindex="0" role="link" aria-label="営業代行事業部の詳細">
+          <div class="v2-div-top"><span class="v2-icon v2-icon-dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span><span class="v2-badges"><span class="v2-badge">主力事業</span></span></div>
           <p class="v2-div-en">Sales Agency</p>
-          <h3 class="v2-div-name">営業代行事業部</h3>
-          <p class="v2-div-desc">訪問販売を中心とした営業代行。</p>
-          <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <h3 class="v2-feat-name">営業代行<span class="nw">事業部</span></h3>
+          <p class="v2-feat-desc">訪問販売で、光回線などの通信回線の契約を獲得します。</p>
+          <ul class="v2-chips"><li>訪問販売</li><li>通信回線</li></ul>
+          <span class="v2-more v2-more-light">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('consulting')" tabindex="0" role="link" aria-label="コンサルティング事業部の詳細">
+      </div>
+      <p class="v2-sub-head reveal">その他の事業部</p>
+      <div class="v2-divs">
+        <article class="v2-div reveal reveal-delay-1" onclick="showDetail('consulting')" tabindex="0" role="link" aria-label="コンサルティング事業部の詳細">
           <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span></div>
           <p class="v2-div-en">Consulting</p>
-          <h3 class="v2-div-name">コンサルティング事業部</h3>
-          <p class="v2-div-desc">実践で得たノウハウを法人・個人向けに教育・コンサルティング。</p>
+          <h3 class="v2-div-name">コンサルティング<span class="nw">事業部</span></h3>
+          <p class="v2-div-desc">実践で得たノウハウを、法人・個人向けに教える。</p>
           <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-1" onclick="showDetail('influencer')" tabindex="0" role="link" aria-label="インフルエンサー事業部の詳細">
+        <article class="v2-div reveal reveal-delay-2" onclick="showDetail('influencer')" tabindex="0" role="link" aria-label="インフルエンサー事業部の詳細">
           <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></div>
           <p class="v2-div-en">Influencer</p>
-          <h3 class="v2-div-name">インフルエンサー事業部</h3>
-          <p class="v2-div-desc">マイクロインフルエンサーを中心に企業とのベストマッチングを実現。</p>
+          <h3 class="v2-div-name">インフルエンサー<span class="nw">事業部</span></h3>
+          <p class="v2-div-desc">マイクロインフルエンサーとPRしたい企業をつなぐ。</p>
           <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-2" onclick="showDetail('apparel')" tabindex="0" role="link" aria-label="アパレル事業部の詳細">
+        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('apparel')" tabindex="0" role="link" aria-label="アパレル事業部の詳細">
           <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg></span></div>
           <p class="v2-div-en">Pylex Legend</p>
-          <h3 class="v2-div-name">アパレル事業部</h3>
-          <p class="v2-div-desc">独自ブランド「Pylex Legend」を運営。</p>
+          <h3 class="v2-div-name">アパレル<span class="nw">事業部</span></h3>
+          <p class="v2-div-desc">オリジナルブランド「Pylex Legend」を運営。</p>
           <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('realestate')" tabindex="0" role="link" aria-label="不動産事業部の詳細">
+        <article class="v2-div reveal reveal-delay-1" onclick="showDetail('realestate')" tabindex="0" role="link" aria-label="不動産事業部の詳細">
           <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span></div>
           <p class="v2-div-en">Real Estate</p>
-          <h3 class="v2-div-name">不動産事業部</h3>
-          <p class="v2-div-desc">不動産仲介から将来的には売買事業へ展開。</p>
+          <h3 class="v2-div-name">不動産<span class="nw">事業部</span></h3>
+          <p class="v2-div-desc">不動産の仲介から始め、売買へ広げる。</p>
           <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
-        <article class="v2-div reveal reveal-delay-3" onclick="showDetail('entertainment')" tabindex="0" role="link" aria-label="エンターテイメント事業部の詳細">
+        <article class="v2-div reveal reveal-delay-2" onclick="showDetail('entertainment')" tabindex="0" role="link" aria-label="エンターテイメント事業部の詳細">
           <div class="v2-div-top"><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span></div>
           <p class="v2-div-en">Entertainment</p>
-          <h3 class="v2-div-name">エンターテイメント事業部</h3>
-          <p class="v2-div-desc">イベント・クラブ運営から大規模フェスへ。</p>
+          <h3 class="v2-div-name">エンターテイメント<span class="nw">事業部</span></h3>
+          <p class="v2-div-desc">イベント・クラブ運営から、大規模な音楽フェスへ。</p>
           <span class="v2-more">詳細を見る <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
         </article>
       </div>
@@ -1052,47 +1103,6 @@
 </div>
 
 
-<!-- ========== DETAIL: INFLUENCER ========== -->
-<div id="page-detail-influencer" class="page">
-  <div class="detail-hero">
-    <div class="detail-hero-inner">
-      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
-      <p class="detail-tag">Influencer</p>
-      <h1 class="detail-title">インフルエンサー<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">マイクロインフルエンサーと企業をつなぐ、次世代のマーケティングプラットフォーム</p>
-    </div>
-  </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">インフルエンサー事業部は、フォロワー1,000〜30,000人規模のマイクロインフルエンサーとPRをしたい企業の仲介を行います。単なるマッチングにとどまらず、後には広告代理店として企画から提案まで行い、最適なインフルエンサーをキャスティングすることを目標としています。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#302b63)\'>📱</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#302b63,#4f6ef7)\'>👥</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#a855f7)\'>✨</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">強みと特徴</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>🎯 マイクロインフルエンサー特化</strong><span>大手より高いエンゲージメント率を誇るマイクロインフルエンサーを厳選し、費用対効果の高いプロモーションを実現します。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>🤝 双方向のベストマッチング</strong><span>企業のニーズとインフルエンサーの世界観を丁寧にすり合わせ、自然なPRを実現します。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>📈 広告代理店へのステップアップ</strong><span>将来的には企画・提案からキャスティングまで一貫して担う広告代理店機能を目指します。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>💼 SNSプロモーション支援</strong><span>投稿内容のディレクションやレポーティングまでトータルでサポートします。</span></div>
-      </div>
-    </div>
-    <div class="detail-cta reveal">
-      <h3>インフルエンサー登録・企業のご相談はこちら</h3>
-      <p>インフルエンサーとして活躍したい方、PR案件をご検討の企業様、お気軽にご連絡ください。</p>
-      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
-    </div>
-  </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
-</div>
-
 <!-- ========== DETAIL: CREATIVE ========== -->
 <div id="page-detail-creative" class="page">
   <div class="detail-hero">
@@ -1100,118 +1110,141 @@
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
       <p class="detail-tag">Creative</p>
       <h1 class="detail-title">クリエイティブ<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">AIを使いこなし、うちの会社にしかできないコンテンツを生み出す</p>
+      <p class="detail-subtitle">AIを使った動画制作を軸に、SNS運用代行と物販まで手がける</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">AI動画制作・AI×SNS運用代行・AI×物販など、AIを最大限に活用した事業を展開しています。最新のAI技術を駆使し、他にはできない唯一無二のクリエイティブと収益モデルを提供し続けます。トレンドを常に捉えながら、クライアントの課題を解決するAIソリューションを追求しています。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1536240478700-b869ad10a2ab?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#0f2027,#2c5364)\'>🎬</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#203a43,#2c5364)\'>🤖</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#203a43)\'>💻</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">サービス内容</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>🎬 AI動画制作</strong><span>最新AIツールを駆使した高品質な動画コンテンツを、スピーディかつコスト効率よく制作します。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>📱 SNS運用代行</strong><span>TikTok・Instagram・YouTubeなど各プラットフォームのトレンドに合わせた運用を代行します。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>🎥 企業PR動画</strong><span>企業の魅力を最大限に引き出すPR動画を、企画から撮影・編集まで一貫して制作します。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>🌐 Webサイト制作</strong><span>デザイン性と機能性を兼ね備えたWebサイトを制作します。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>AI動画の制作を軸に、AI動画制作・AI×SNS運用代行・AI×物販の3つの事業を行っています。</p><p>自社でもAI動画のSNSアカウントを複数運営しており、再生回数が100万回を超えた動画も生まれています。自分たちのアカウントで試して結果が出たやり方を、そのままクライアントの支援にも使っています。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>AI動画制作</h3><p>TikTok・Instagramリール・YouTubeショート向けの縦型動画や、企業のPR動画をAIで制作します。テロップや音声がなくても伝わる、言葉に頼らない映像を得意としています。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>AI × SNS運用代行</h3><p>アカウントの設計から、動画の構成・制作・投稿、独自のツールを使ったデータ分析までをまとめて請け負う月額制のサービスです。</p></div></li>
+          <li class="dv-item"><span class="dv-num">03</span><div><h3>AI × 物販</h3><p>AI動画で商品を紹介し、自社のオンラインストアで販売します。在庫を持たないドロップシッピングの形で運営しています。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="creative" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
-      <h3>クリエイティブのご相談はこちら</h3>
-      <p>動画制作やSNS運用についてお気軽にご相談ください。</p>
+      <h3>AI動画・SNS運用のご相談はこちら</h3>
+      <p>動画制作やSNS運用代行のご依頼、お見積もりなど、お気軽にご相談ください。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
   <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
-<!-- ========== DETAIL: DIGITAL MARKETING ========== -->
+<!-- ========== DETAIL: DIGITAL ========== -->
 <div id="page-detail-digital" class="page">
   <div class="detail-hero">
     <div class="detail-hero-inner">
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
       <p class="detail-tag">Digital Marketing</p>
       <h1 class="detail-title">デジタルマーケティング<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">SNSを活用した再現性のある収益モデルを構築し、若者の挑戦を後押しする</p>
+      <p class="detail-subtitle">SNSでのアフィリエイトと、AI検索で選ばれるための最適化（AIO）</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">アフィリエイト事業とAIO（AI Optimization）事業を展開。コンテンツ制作から収益化まで一貫して行い、AIを活用した最適化で再現性のある収益モデルを構築します。市場分析と検証を繰り返しながら、デジタルマーケティングの最前線を走り続けます。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#134e5e,#71b280)\'>📊</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#71b280,#134e5e)\'>💹</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#0f4c81,#134e5e)\'>📱</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">特徴</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>📈 再現性のある収益モデル</strong><span>データに基づいた市場分析と検証を繰り返し、誰でも再現できる収益モデルを構築します。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>💰 若くして稼げる環境</strong><span>年齢・経験不問。やる気さえあれば稼げる仕組みを整えています。若くして稼ぎたい方大歓迎！</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>🔗 コンサルへの橋渡し</strong><span>事業で培ったノウハウをコンサルティング事業に還元し、より多くの人を支援します。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>📱 TikTok・SNS特化</strong><span>最もトレンドのSNSプラットフォームを活用し、最大限のリーチと収益を狙います。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>アフィリエイト事業とAIO（AI Optimization）事業の2つを行っています。</p><p>アフィリエイトでは、SNSで商品やサービスを紹介し、成果に応じた報酬で収益を上げています。そこで積み上げた「どうすれば人に選ばれるか」の知見を、AI検索の時代に合わせて企業の集客に活かすのがAIO事業です。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>アフィリエイト</h3><p>SNSでの発信を通じて商品やサービスを紹介し、成果報酬で収益化しています。投稿ごとの数字を見ながら、伸びる型を検証し続けています。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>AIO（AI検索最適化）</h3><p>ChatGPTやGeminiなどのAIに「おすすめの会社は？」と聞かれたとき、企業の名前が挙がるように情報を整えます。URLを入れるだけで使える、無料のAIスコア診断も公開しています。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="digital" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
-      <h3>AIO（AI検索最適化）で次世代の集客を</h3>
-      <p>ChatGPT・GeminiなどAI検索に御社が選ばれるための最適化。無料のAIスコア診断も試せます。</p>
-      <a href="aio.html" class="btn-main" style="display:inline-block;text-decoration:none;margin-right:12px;margin-bottom:12px;">AIOサービス詳細を見る</a>
+      <h3>AIO（AI検索最適化）について</h3>
+      <p>AI検索で自社がどう見えているか、無料の診断ツールで確認できます。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+      <a class="btn-main" href="aio.html" style="display:inline-block;text-decoration:none;margin:0 0 0 8px;">AIOのページを見る</a>
     </div>
   </div>
   <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
-<!-- ========== DETAIL: CONSULTING ========== -->
-<div id="page-detail-consulting" class="page">
+<!-- ========== DETAIL: TELECOM ========== -->
+<div id="page-detail-telecom" class="page">
   <div class="detail-hero">
     <div class="detail-hero-inner">
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
-      <p class="detail-tag">Consulting</p>
-      <h1 class="detail-title">コンサルティング<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">実績から生まれたノウハウを、法人・個人への教育・支援に</p>
+      <p class="detail-tag">Telecom</p>
+      <h1 class="detail-title">通信<span class="grad">事業部</span></h1>
+      <p class="detail-subtitle">商業施設でイベントを開き、来場者に携帯のSIM・端末をご案内する</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">クリエイティブ事業部やデジタルマーケティング事業部で実際に積み上げてきたノウハウを、法人・個人向けにコンサルティングし教育する事業部です。机上の空論ではなく、実際に成果を出した方法論をそのままお伝えします。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#4f6ef7)\'>💡</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#4f6ef7,#a855f7)\'>👥</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#302b63)\'>📚</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">サービス内容</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>🏢 法人向けコンサルティング</strong><span>SNS運用・デジタルマーケティング・AI活用について、企業の課題に合わせた戦略を提案します。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>👤 個人向けコンサルティング</strong><span>副業・独立を目指す個人に向けて、収益化のロードマップを一緒に設計します。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>📖 ノウハウ教育</strong><span>SNS収益化・アフィリエイト・AI活用など、実績に基づいた教育プログラムを提供します。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>🔄 継続サポート</strong><span>単発ではなく、成果が出るまで継続的にサポートする体制を整えています。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>イオンモールなどの商業施設や家電量販店で、ガラポンやビンゴといった来場者が参加できるイベントを開いています。</p><p>イベントに参加していただいた方に、携帯のSIMや端末の新規契約・乗り換えをご案内するのが仕事です。売り込むのではなく、楽しんでもらったうえで自然に相談につなげることを大切にしています。現場はアルバイトスタッフを中心としたチームで運営しています。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>イベントの運営</h3><p>ガラポンやビンゴなど、施設や客層に合わせた参加型のイベントを企画し、当日の運営まで行います。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>通信契約のご案内</h3><p>イベントに来た方に、携帯のSIMや端末の新規契約・乗り換えをご案内します。</p></div></li>
+          <li class="dv-item"><span class="dv-num">03</span><div><h3>現場スタッフの育成</h3><p>スタッフの採用から、接客やご案内の仕方の研修まで行い、現場に出られる体制を整えています。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="telecom" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
-      <h3>コンサルティングのご相談はこちら</h3>
-      <p>法人・個人問わず、お気軽にご相談ください。</p>
+      <h3>通信事業部へのお問い合わせ</h3>
+      <p>イベントの出展や、スタッフとして働くことについてのご相談はこちらから。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+      <a class="btn-main" href="recruit.html" style="display:inline-block;text-decoration:none;margin:0 0 0 8px;">採用情報を見る</a>
+    </div>
+  </div>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
+</div>
+
+<!-- ========== DETAIL: TELEMARKETING ========== -->
+<div id="page-detail-telemarketing" class="page">
+  <div class="detail-hero">
+    <div class="detail-hero-inner">
+      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
+      <p class="detail-tag">Telemarketing · New</p>
+      <h1 class="detail-title">テレアポ<span class="grad">事業部</span></h1>
+      <p class="detail-subtitle">電話で企業に直接アプローチし、無料の支援を入口にグループの事業へつなげる</p>
+    </div>
+  </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>2026年に立ち上げた、Pylex Groupの新しい営業部隊です。</p><p>テレアポチームが企業に電話でアプローチし、無料のコンサルティングやInstagram運用をご提案して、実際に支援します。その中でAIO（AI検索最適化）も組み合わせ、成果を見ていただいたうえで、グループの有料サービスをご提案します。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Flow</p><h2 class="dv-h">営業の流れ</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>テレアポ</h3><p>テレアポチームが企業に電話でアプローチします。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>無料で支援</h3><p>無料のコンサルティングやInstagram運用をご提案し、実際に支援します。</p></div></li>
+          <li class="dv-item"><span class="dv-num">03</span><div><h3>AIOも組み合わせる</h3><p>支援の中で、AI検索最適化もあわせて進めます。</p></div></li>
+          <li class="dv-item"><span class="dv-num">04</span><div><h3>有料サービスへ</h3><p>成果をもとに、AIO・コンサルティング・SNS運用代行をご提案します。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="telemarketing" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
+    <div class="detail-cta reveal">
+      <h3>テレアポ事業部では仲間を募集中です</h3>
+      <p>サービスについてのご相談や、テレアポスタッフへの応募はこちらから。</p>
+      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+      <a class="btn-main" href="recruit.html" style="display:inline-block;text-decoration:none;margin:0 0 0 8px;">採用情報を見る</a>
     </div>
   </div>
   <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
@@ -1224,34 +1257,99 @@
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
       <p class="detail-tag">Sales Agency</p>
       <h1 class="detail-title">営業代行<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">訪問販売で営業スキルを磨き、若くして稼ぐ力を身につける</p>
+      <p class="detail-subtitle">訪問販売で、光回線などの通信回線の契約を獲得する</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">訪問販売を中心とした営業代行事業です。主に通信回線（光回線など）の契約を訪問営業によって獲得します。若くして営業スキルを磨きたい方、しっかり稼ぎたい方は大歓迎です！</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#232526,#414345)\'>🤝</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#414345,#232526)\'>💼</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#232526,#555)\'>📋</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">特徴</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>💪 営業スキルが身につく</strong><span>訪問営業という最前線で、実践的な営業スキルを短期間で習得できます。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>💰 しっかり稼げる</strong><span>成果報酬型のため、頑張った分だけ収入に直結します。若くして高収入を狙えます。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>🌱 未経験歓迎</strong><span>営業未経験でも丁寧にサポートします。やる気のある方なら大歓迎です。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>📡 通信商材に特化</strong><span>需要の高い通信回線の営業で、安定した案件を確保しています。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>訪問販売を中心とした営業代行の事業部です。ご家庭やお店を訪問し、主に光回線などの通信回線の契約を獲得しています。</p><p>営業部隊の強化にあわせて、訪問販売を再開しました。成果がそのまま報酬に反映される仕事なので、若いうちから営業の力をつけて、しっかり稼ぎたい人に向いています。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>訪問営業による契約獲得</h3><p>ご家庭やお店を訪問し、光回線などの通信回線の契約を獲得します。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>営業スタッフの育成</h3><p>未経験から始めても動けるように、訪問の進め方やトークを現場で教えます。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="sales" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
       <h3>営業に挑戦したい方はこちら</h3>
-      <p>若くして稼ぎたい方、営業スキルを身につけたい方、ぜひご連絡ください。</p>
+      <p>営業代行のご依頼、営業スタッフとして働くことについてのご相談はお気軽にどうぞ。</p>
+      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+      <a class="btn-main" href="recruit.html" style="display:inline-block;text-decoration:none;margin:0 0 0 8px;">採用情報を見る</a>
+    </div>
+  </div>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
+</div>
+
+<!-- ========== DETAIL: CONSULTING ========== -->
+<div id="page-detail-consulting" class="page">
+  <div class="detail-hero">
+    <div class="detail-hero-inner">
+      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
+      <p class="detail-tag">Consulting</p>
+      <h1 class="detail-title">コンサルティング<span class="grad">事業部</span></h1>
+      <p class="detail-subtitle">自分たちで成果を出したやり方を、法人・個人に教える</p>
+    </div>
+  </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>クリエイティブ事業部やデジタルマーケティング事業部で実際に積み上げてきたノウハウを、法人・個人向けに教える事業部です。</p><p>机上の理論ではなく、自分たちのアカウントや事業で試して結果が出た方法をお伝えします。テレアポ事業部からつながった企業への無料コンサルティングも、この事業部が担当しています。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>法人向けコンサルティング</h3><p>SNS運用、AIの活用、AIO（AI検索最適化）について、企業の課題に合わせて進め方をご提案します。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>個人向けコンサルティング</h3><p>SNSで発信して収益化したい個人に向けて、何から始めるかを一緒に設計します。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="consulting" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
+    <div class="detail-cta reveal">
+      <h3>コンサルティングのご相談はこちら</h3>
+      <p>法人・個人を問わず、お気軽にご相談ください。</p>
+      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
+    </div>
+  </div>
+  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
+</div>
+
+<!-- ========== DETAIL: INFLUENCER ========== -->
+<div id="page-detail-influencer" class="page">
+  <div class="detail-hero">
+    <div class="detail-hero-inner">
+      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
+      <p class="detail-tag">Influencer</p>
+      <h1 class="detail-title">インフルエンサー<span class="grad">事業部</span></h1>
+      <p class="detail-subtitle">マイクロインフルエンサーと、PRしたい企業をつなぐ</p>
+    </div>
+  </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>フォロワー1,000〜30,000人規模のマイクロインフルエンサーと、商品やサービスをPRしたい企業の間に入り、案件をつなぐ事業部です。</p><p>フォロワー数の多さよりも、フォロワーとの距離の近さを重視しています。将来は、企画の提案からキャスティングまでを一貫して行う広告代理店の機能を持つことを目指しています。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>インフルエンサーのキャスティング</h3><p>企業の商品やターゲットに合うインフルエンサーを選び、PR案件をつなぎます。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>インフルエンサー登録</h3><p>フォロワー1,000人以上の方なら登録できます。登録や手続きに費用はかかりません。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="influencer" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
+    <div class="detail-cta reveal">
+      <h3>インフルエンサー登録・企業のご相談はこちら</h3>
+      <p>インフルエンサーとして登録したい方、PRを検討している企業の方はお気軽にご連絡ください。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
@@ -1265,75 +1363,63 @@
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
       <p class="detail-tag">Pylex Legend</p>
       <h1 class="detail-title">アパレル<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">社長の「服が大好き」という情熱から生まれたブランド「Pylex Legend」</p>
+      <p class="detail-subtitle">オリジナルブランド「Pylex Legend」を運営する</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">社長が服を心から愛しているところから立ち上げたアパレルブランド「Pylex Legend」を運営する事業部です。服が大好きな方、アパレルに興味がある方は大歓迎です！Pylex Groupの世界観をファッションで体現する、新しい価値を創造します。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#2c003e,#8e0e00)\'>👗</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#8e0e00,#2c003e)\'>🛍️</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#2c003e)\'>✨</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">ブランドについて</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>👑 Pylex Legend</strong><span>Pylex Groupの精神を体現するオリジナルアパレルブランド。「伝説を作る」という思いを込めています。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>❤️ 服への情熱</strong><span>社長自らが服を愛してやまないからこそ生まれた、本物のこだわりを持つブランドです。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>👕 アパレル好き歓迎</strong><span>服が好きな方、アパレル業界に興味がある方、一緒にブランドを育てましょう。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>🌐 SNSとの連携</strong><span>グループのSNSマーケティング力を活かし、ブランドを効果的に発信します。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>代表の「服が好き」という思いから立ち上げた、オリジナルのアパレルブランド「Pylex Legend」を運営しています。</p><p>Pylex Groupの世界観を服で表現し、グループのSNSでの発信力を活かしてブランドを育てていきます。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Services</p><h2 class="dv-h">事業内容</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>ブランドの運営</h3><p>「Pylex Legend」の企画から販売までを行います。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>SNSでの発信</h3><p>グループのSNSマーケティングの経験を活かして、ブランドを発信します。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="apparel" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
-      <h3>Pylex Legendに興味がある方はこちら</h3>
-      <p>ブランドについてのお問い合わせ、コラボのご相談はお気軽にどうぞ。</p>
+      <h3>Pylex Legendへのお問い合わせ</h3>
+      <p>ブランドについてのお問い合わせや、コラボのご相談はお気軽にどうぞ。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
   <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
 </div>
 
-<!-- ========== DETAIL: REAL ESTATE ========== -->
+<!-- ========== DETAIL: REALESTATE ========== -->
 <div id="page-detail-realestate" class="page">
   <div class="detail-hero">
     <div class="detail-hero-inner">
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
       <p class="detail-tag">Real Estate</p>
       <h1 class="detail-title">不動産<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">仲介から始まり、信用を積み上げながら売買事業へ展開する</p>
+      <p class="detail-subtitle">仲介から始め、信用を積み上げて売買事業へ広げる</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">不動産の営業を行う事業部です。まずは不動産仲介を中心にスタートし、会社の信用が積み上がってきたら売買事業も始める予定です。デジタルマーケティングと不動産の融合で、新しい不動産営業のかたちを目指します。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#2d4a8a)\'>🏙️</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#2d4a8a,#1a1a2e)\'>🏠</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a1a2e,#0f2460)\'>🏢</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業ロードマップ</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>🔑 Phase 1：不動産仲介</strong><span>まずは仲介業務からスタート。お客様のニーズに合った物件を丁寧にご提案します。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>🏢 Phase 2：売買事業</strong><span>信用と実績を積み上げた上で、不動産売買事業へと展開していきます。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>📱 デジタルとの融合</strong><span>SNSやデジタルマーケティングを活用した、新しいスタイルの不動産営業を展開します。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>🤝 信頼の積み上げ</strong><span>スピードよりも信頼。一件一件丁寧に向き合い、長期的な関係を築きます。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>不動産の営業を行う事業部です。</p><p>まずは不動産の仲介から始め、会社としての信用が積み上がってきた段階で、売買事業にも広げていく計画です。グループのSNSやデジタルマーケティングの力を、物件の集客にも活かしていきます。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Roadmap</p><h2 class="dv-h">事業の進め方</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>不動産の仲介</h3><p>お客様の希望に合った物件を探し、ご提案します。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>不動産の売買</h3><p>信用と実績を積み上げたうえで、売買事業に広げます。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="realestate" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
       <h3>不動産についてのご相談はこちら</h3>
-      <p>物件探し・不動産営業に関するご相談はお気軽にどうぞ。</p>
+      <p>物件探しなど、不動産に関するご相談はお気軽にどうぞ。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
     </div>
   </div>
@@ -1347,120 +1433,30 @@
       <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
       <p class="detail-tag">Entertainment</p>
       <h1 class="detail-title">エンターテイメント<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">音楽好きが好きを共有できる場所をつくり、Ultra Japanのような大規模イベントへ</p>
+      <p class="detail-subtitle">音楽好きが集まれる場所をつくり、大規模な音楽フェスを目指す</p>
     </div>
   </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">イベント運営・クラブ運営・大規模イベント企画を通じて、音楽好きが好きを共有できるような環境を作り上げます。最終的にはUltra Japanのような大規模音楽フェスを自分たちで企画・運営することを目標としています。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1f003e,#9b00d3)\'>🎭</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#9b00d3,#1f003e)\'>🎵</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1f003e,#4f6ef7)\'>🎶</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">目指す世界</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>🎪 イベント運営</strong><span>小規模なイベントから始まり、規模を拡大しながら音楽コミュニティを育てます。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>🎧 クラブ運営</strong><span>音楽好きが集まれる場所を提供し、カルチャーを生み出す拠点を作ります。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>🏟️ 大規模フェスへ</strong><span>最終目標はUltra Japanのような大規模音楽フェスの自主企画・運営です。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>📱 SNSとの連携</strong><span>イベント情報発信にSNSマーケティングを活用し、集客力を最大化します。</span></div>
-      </div>
-    </div>
+  <div class="dv-body">
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Overview</p><h2 class="dv-h">事業概要</h2></div>
+      <div class="dv-text"><p>イベントやクラブの運営を通じて、音楽好きが「好き」を共有できる場所をつくる事業部です。</p><p>小さなイベントから始めて少しずつ規模を広げ、最終的にはUltra Japanのような大規模な音楽フェスを自分たちで企画・運営することを目標にしています。</p></div>
+    </section>
+    <section class="dv-sec reveal">
+      <div class="dv-side"><p class="v2-tag">Roadmap</p><h2 class="dv-h">事業の進め方</h2></div>
+      <ol class="dv-list">
+          <li class="dv-item"><span class="dv-num">01</span><div><h3>イベントの運営</h3><p>小さなイベントから始めて、音楽好きのコミュニティを育てます。</p></div></li>
+          <li class="dv-item"><span class="dv-num">02</span><div><h3>クラブの運営</h3><p>音楽好きが集まり、カルチャーが生まれる拠点をつくります。</p></div></li>
+          <li class="dv-item"><span class="dv-num">03</span><div><h3>大規模な音楽フェス</h3><p>自分たちで企画・運営する、大規模な音楽フェスの開催を目指します。</p></div></li>
+      </ol>
+    </section>
+    <section class="dv-sec dv-photos-sec reveal" data-photos="entertainment" hidden>
+      <div class="dv-side"><p class="v2-tag">Photos</p><h2 class="dv-h">活動の様子</h2></div>
+      <div class="dv-photos"></div>
+    </section>
     <div class="detail-cta reveal">
       <h3>イベントに関するご相談はこちら</h3>
-      <p>イベント出演・コラボ・協賛などのご相談はお気軽にどうぞ。</p>
+      <p>イベントへの出演、コラボ、協賛などのご相談はお気軽にどうぞ。</p>
       <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
-    </div>
-  </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
-</div>
-
-<!-- ========== DETAIL: TELECOM ========== -->
-<div id="page-detail-telecom" class="page">
-  <div class="detail-hero">
-    <div class="detail-hero-inner">
-      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
-      <p class="detail-tag">Telecom</p>
-      <h1 class="detail-title">通信<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">イオンモール等でのイベント運営を通じて、SIM・端末契約を獲得する</p>
-    </div>
-  </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">イオンモールなどの商業施設でガラポンやビンゴなどのイベントを運営し、そのイベントを通じて携帯のSIMや端末を契約していただく営業を行う事業部です。楽しいイベントを演出しながら、自然な形で通信契約につなげます。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">イメージ</h2>
-      <div class="detail-images">
-        <div class="detail-img-wrap reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#0f2460,#1a4a9e)\'>📶</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#1a4a9e,#0f2460)\'>📱</div>'"></div>
-        <div class="detail-img-wrap reveal reveal-delay-3"><img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=700&q=80" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'detail-img-placeholder\' style=\'background:linear-gradient(135deg,#0f2460,#4f6ef7)\'>🎯</div>'"></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">特徴</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>🎰 楽しいイベント演出</strong><span>ガラポン・ビンゴなど、来場者が楽しめるイベントを企画・運営します。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>🏬 商業施設での展開</strong><span>イオンモール等の集客力のある商業施設を活用し、多くのお客様にアプローチします。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>📱 SIM・端末契約</strong><span>イベントを通じて自然な形で携帯のSIMや端末の契約につなげます。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>🤝 エンタメ×営業</strong><span>エンターテイメント事業部との連携で、より魅力的なイベント体験を提供します。</span></div>
-      </div>
-    </div>
-    <div class="detail-cta reveal">
-      <h3>通信事業部へのお問い合わせ</h3>
-      <p>イベント出展・通信契約についてのご相談はお気軽にどうぞ。</p>
-      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
-    </div>
-  </div>
-  <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
-</div>
-
-
-<!-- ========== DETAIL: TELEMARKETING ========== -->
-<div id="page-detail-telemarketing" class="page">
-  <div class="detail-hero">
-    <div class="detail-hero-inner">
-      <button class="back-btn" onclick="showPage('home'); scrollToSection('divisions');">← 事業紹介に戻る</button>
-      <p class="detail-tag">Telemarketing · New</p>
-      <h1 class="detail-title">テレアポ<span class="grad">事業部</span></h1>
-      <p class="detail-subtitle">電話で企業に直接アプローチし、無料の支援を入口にグループの事業へつなぐ</p>
-    </div>
-  </div>
-  <div class="detail-body">
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">事業概要</h2>
-      <p class="detail-text">2026年に立ち上げた、Pylex Groupの新しい営業部隊です。テレアポチームが企業に電話でアプローチし、無料のコンサルティングやInstagram運用を提案して実際に支援します。支援の中でAIO（AI検索最適化）なども組み合わせ、成果を見ていただいたうえでグループの有料サービスへとつなげます。</p>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">営業の流れ</h2>
-      <div class="v2-steps">
-        <div class="v2-step"><span class="v2-step-num">STEP 1</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><strong>テレアポ</strong><span>テレアポチームが企業に電話でアプローチします。</span></div>
-        <div class="v2-step"><span class="v2-step-num">STEP 2</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><strong>無料で支援</strong><span>無料コンサル・Instagram運用を提案し、本当に実行します。</span></div>
-        <div class="v2-step"><span class="v2-step-num">STEP 3</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span><strong>AIOも組み合わせる</strong><span>支援の中でAI検索最適化もセットで進めます。</span></div>
-        <div class="v2-step"><span class="v2-step-num">STEP 4</span><span class="v2-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><strong>有料サービスへ</strong><span>成果をもとに、AIO・コンサル・SNS運用代行をご提案します。</span></div>
-      </div>
-    </div>
-    <div class="detail-section reveal">
-      <h2 class="detail-section-title">特徴</h2>
-      <div class="detail-points">
-        <div class="detail-point reveal reveal-delay-1"><strong>📞 電話で直接届ける</strong><span>広告やSNSでは届きにくい企業の決裁者に、電話で直接アプローチします。</span></div>
-        <div class="detail-point reveal reveal-delay-2"><strong>🤝 まず無料で結果を見せる</strong><span>最初に無料で支援を行い、信頼を得てから本格的なご提案をします。</span></div>
-        <div class="detail-point reveal reveal-delay-3"><strong>🔗 グループ事業への入口</strong><span>AIO・コンサルティング・SNS運用代行など、グループ全体の事業につなげます。</span></div>
-        <div class="detail-point reveal reveal-delay-4"><strong>📈 データで改善し続ける</strong><span>架電数やアポ率を記録し、トークや対象リストを継続的に改善します。</span></div>
-      </div>
-    </div>
-    <div class="detail-cta reveal">
-      <h3>テレアポ事業部では仲間を募集中です</h3>
-      <p>サービスについてのご相談、テレアポスタッフへのご応募はこちらから。</p>
-      <button class="btn-main" onclick="showPage('home'); scrollToSection('contact');">お問い合わせ</button>
-      <a class="btn-main" href="recruit.html" style="display:inline-block;text-decoration:none;margin-left:8px;">採用情報を見る</a>
     </div>
   </div>
   <footer><div class="footer-logo"><img src="logo.png" alt="Pylex Group"></div><p>© 2026 Pylex Group. All rights reserved.</p></footer>
@@ -1570,6 +1566,29 @@
       observer.observe(el);
     });
   }
+
+
+  // ===== 事業部ページの写真 =====
+  // 写真を img/divisions/ に置き、下の配列にファイル名を足すと「活動の様子」に表示されます。
+  const DIVISION_PHOTOS = {
+    creative: [], digital: [], telecom: [], telemarketing: [], sales: [],
+    consulting: [], influencer: [], apparel: [], realestate: [], entertainment: []
+  };
+  document.querySelectorAll('.dv-photos-sec').forEach(sec => {
+    const list = DIVISION_PHOTOS[sec.dataset.photos] || [];
+    if (!list.length) return;
+    const box = sec.querySelector('.dv-photos');
+    list.forEach(p => {
+      const fig = document.createElement('figure');
+      fig.className = 'dv-photo';
+      const img = document.createElement('img');
+      img.src = 'img/divisions/' + p.file; img.alt = p.alt || ''; img.loading = 'lazy';
+      fig.appendChild(img);
+      if (p.caption) { const c = document.createElement('figcaption'); c.textContent = p.caption; fig.appendChild(c); }
+      box.appendChild(fig);
+    });
+    sec.hidden = false;
+  });
 
   initReveal();
   document.querySelectorAll('[role="link"][onclick]').forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}}));
